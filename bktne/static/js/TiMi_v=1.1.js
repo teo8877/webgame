@@ -133,7 +133,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    checkLastSeen();
+    setShowHello(false);
 
 });
 
