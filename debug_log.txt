@@ -1,0 +1,132 @@
+Array
+(
+    [serial] => 10011239410332
+    [code] => 513063793964127
+    [card_type] => Viettel
+    [card_amount] => 10000
+    [submit] => 
+)
+card_type: VIETTEL, pin: 513063793964127, serial: 10011239410332, card_amount: 10000
+Data sent: Array
+(
+    [sign] => 23cede3de9875bdd58979740361797d1
+    [telco] => VIETTEL
+    [code] => 513063793964127
+    [serial] => 10011239410332
+    [amount] => 10000
+    [request_id] => 217392
+    [partner_id] => 8371107981
+    [command] => charging
+)
+
+API Response: {"status":102,"message":"WRONG_MERCHANT_IP"}
+Array
+(
+    [serial] => 10011239410332
+    [code] => 513063793964127
+    [card_type] => Viettel
+    [card_amount] => 10000
+    [submit] => 
+)
+card_type: VIETTEL, pin: 513063793964127, serial: 10011239410332, card_amount: 10000
+Data sent: Array
+(
+    [sign] => 23cede3de9875bdd58979740361797d1
+    [telco] => VIETTEL
+    [code] => 513063793964127
+    [serial] => 10011239410332
+    [amount] => 10000
+    [request_id] => 483420
+    [partner_id] => 8371107981
+    [command] => charging
+)
+
+API Response: {"status":102,"message":"WRONG_MERCHANT_IP"}
+Array
+(
+    [serial] => 10011239410332
+    [code] => 513063793964127
+    [card_type] => Viettel
+    [card_amount] => 10000
+    [submit] => 
+)
+card_type: VIETTEL, pin: 513063793964127, serial: 10011239410332, card_amount: 10000
+Data sent: Array
+(
+    [sign] => 23cede3de9875bdd58979740361797d1
+    [telco] => VIETTEL
+    [code] => 513063793964127
+    [serial] => 10011239410332
+    [amount] => 10000
+    [request_id] => 722051
+    [partner_id] => 8371107981
+    [command] => charging
+)
+
+API Response: {"status":102,"message":"WRONG_MERCHANT_IP"}
+Array
+(
+    [serial] => 10011239410332
+    [code] => 513063793964127
+    [card_type] => Viettel
+    [card_amount] => 10000
+    [submit] => 
+)
+card_type: VIETTEL, pin: 513063793964127, serial: 10011239410332, card_amount: 10000
+Data sent: Array
+(
+    [sign] => 23cede3de9875bdd58979740361797d1
+    [telco] => VIETTEL
+    [code] => 513063793964127
+    [serial] => 10011239410332
+    [amount] => 10000
+    [request_id] => 398294
+    [partner_id] => 8371107981
+    [command] => charging
+)
+
+API Response: {"status":102,"message":"WRONG_MERCHANT_IP"}
+Array
+(
+    [serial] => 10011239410332
+    [code] => 513063793964127
+    [card_type] => Viettel
+    [card_amount] => 10000
+    [submit] => 
+)
+card_type: VIETTEL, pin: 513063793964127, serial: 10011239410332, card_amount: 10000
+Data sent: Array
+(
+    [sign] => 23cede3de9875bdd58979740361797d1
+    [telco] => VIETTEL
+    [code] => 513063793964127
+    [serial] => 10011239410332
+    [amount] => 10000
+    [request_id] => 284066
+    [partner_id] => 8371107981
+    [command] => charging
+)
+
+API Response: {"status":102,"message":"WRONG_MERCHANT_IP"}
+Array
+(
+    [serial] => 10011239410332
+    [code] => 513063793964127
+    [card_type] => Viettel
+    [card_amount] => 10000
+    [submit] => 
+)
+card_type: VIETTEL, pin: 513063793964127, serial: 10011239410332, card_amount: 10000
+Data sent: Array
+(
+    [sign] => 23cede3de9875bdd58979740361797d1
+    [telco] => VIETTEL
+    [code] => 513063793964127
+    [serial] => 10011239410332
+    [amount] => 10000
+    [request_id] => 453690
+    [partner_id] => 8371107981
+    [command] => charging
+)
+
+API Response: {"status":102,"message":"WRONG_MERCHANT_IP"}

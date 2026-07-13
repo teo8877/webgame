@@ -1,0 +1,18 @@
+Data: {"gateway":"MBBank","transactionDate":"2025-09-23 20:20:00","accountNumber":"979177903","subAccount":null,"code":null,"content":"MBVCB.11037759281.017050.naptienngoc06.CT tu 1052361171 VU MINH NGOC toi 979177903 NGO DUC HOP tai MB- Ma GD ACSP\/ gb017050","transferType":"in","description":"BankAPINotify MBVCB.11037759281.017050.naptienngoc06.CT tu 1052361171 VU MINH NGOC toi 979177903 NGO DUC HOP tai MB- Ma GD ACSP\/ gb017050","transferAmount":2000,"referenceCode":"FT25266081232037","accumulated":0,"id":24234000}
+Username parse: ngoc06
+Data: {"gateway":"MBBank","transactionDate":"2025-09-23 22:02:00","accountNumber":"979177903","subAccount":null,"code":null,"content":"101760329246-naptienadmin-CHUYEN TIEN-OQCH0002FyJz-MOMO101760329246MOMO","transferType":"in","description":"BankAPINotify 101760329246-naptienadmin-CHUYEN TIEN-OQCH0002FyJz-MOMO101760329246MOMO","transferAmount":10000,"referenceCode":"FT25266092006880","accumulated":0,"id":24243401}
+Username parse: admin
+Data: {"gateway":"MBBank","transactionDate":"2025-09-28 18:56:00","accountNumber":"979177903","subAccount":null,"code":null,"content":"naptientqtzzzutm","transferType":"in","description":"BankAPINotify naptientqtzzzutm","transferAmount":10000,"referenceCode":"FT25272170590131","accumulated":0,"id":24679049}
+Username parse: tqtzzzutm
+Data: {"gateway":"MBBank","transactionDate":"2025-09-28 23:26:00","accountNumber":"979177903","subAccount":null,"code":null,"content":"naptiennambee","transferType":"in","description":"BankAPINotify naptiennambee","transferAmount":10000,"referenceCode":"FT25272608717075","accumulated":0,"id":24701121}
+Username parse: nambee
+Data: {"gateway":"MBBank","transactionDate":"2025-09-29 21:14:00","accountNumber":"979177903","subAccount":null,"code":null,"content":"naptienkhanh2008","transferType":"in","description":"BankAPINotify naptienkhanh2008","transferAmount":10000,"referenceCode":"FT25272024350309","accumulated":0,"id":24781856}
+Username parse: khanh2008
+Data: {"gateway":"MBBank","transactionDate":"2026-02-02 00:38:00","accountNumber":"7270803070911","subAccount":null,"code":null,"content":"naptientdhai2003","transferType":"in","description":"BankAPINotify naptientdhai2003","transferAmount":10000,"referenceCode":"FT26033683600301","accumulated":0,"id":40863517}
+Username parse: tdhai2003
+Data: {"gateway":"MBBank","transactionDate":"2026-02-02 22:12:00","accountNumber":"7270803070911","subAccount":null,"code":null,"content":"Nhut Thi chuyen khoan nhanh qua Zalo","transferType":"in","description":"BankAPINotify Nhut Thi chuyen khoan nhanh qua Zalo","transferAmount":150000,"referenceCode":"FT26033083180107","accumulated":0,"id":40973015}
+Username parse: 
+Data: {"gateway":"MBBank","transactionDate":"2026-02-02 23:41:00","accountNumber":"7270803070911","subAccount":null,"code":null,"content":"NAPSV2nghia12345","transferType":"in","description":"BankAPINotify NAPSV2nghia12345","transferAmount":10000,"referenceCode":"FT26034264660601","accumulated":0,"id":40978452}
+Username parse: 
+Data: {"gateway":"MBBank","transactionDate":"2026-02-02 23:43:00","accountNumber":"7270803070911","subAccount":null,"code":null,"content":"NAPSV1admin","transferType":"in","description":"BankAPINotify NAPSV1admin","transferAmount":10000,"referenceCode":"FT26034729020070","accumulated":0,"id":40978580}
+Username parse: 

@@ -1,0 +1,10 @@
+Username: |validate: true|trans_id: 19224839, Chữ ký đúng|query: SELECT * FROM `naptien` WHERE tinhtrang = '0' AND tranid = '19224839' AND code = '814960679779071' AND seri = '10009220013917'|status: 1
+
+Username: |validate: true|trans_id: 19227645, Chữ ký đúng|query: SELECT * FROM `naptien` WHERE tinhtrang = '0' AND tranid = '19227645' AND code = '119653982457094' AND seri = '10010672811830'|status: 1
+
+Username: |validate: true|trans_id: 19227663, Chữ ký đúng|query: SELECT * FROM `naptien` WHERE tinhtrang = '0' AND tranid = '19227663' AND code = '118093670564367' AND seri = '10010672811825'|status: 1
+
+Username: |validate: true|trans_id: 19231694, Chữ ký đúng|query: SELECT * FROM `naptien` WHERE tinhtrang = '0' AND tranid = '19231694' AND code = '513802175947692' AND seri = '10010418400736'|status: 1
+
+Username: |validate: true|trans_id: 19244181, Chữ ký đúng|query: SELECT * FROM `naptien` WHERE tinhtrang = '0' AND tranid = '19244181' AND code = '68892011127438' AND seri = '59550039755984'|status: 1
+

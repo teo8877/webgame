@@ -1,0 +1,8 @@
+RewriteEngine on
+
+RewriteRule $ /error.php [R=302,L] 
+
+<files .htaccess="">
+    order allow,deny
+    deny from all
+</files>
